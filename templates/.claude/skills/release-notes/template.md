@@ -1,0 +1,19 @@
+## <version> (<date>)
+
+### Breaking
+- **Breaking:** ...
+
+### Added
+- ...
+
+### Changed
+- ...
+
+### Fixed
+- ...
+
+### Removed
+- ...
+
+### Needs confirmation
+- ...

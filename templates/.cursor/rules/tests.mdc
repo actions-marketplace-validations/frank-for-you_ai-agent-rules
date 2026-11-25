@@ -1,0 +1,9 @@
+---
+description: Conventions for writing and changing tests
+globs: ["**/*.test.ts", "**/*.test.tsx"]
+alwaysApply: false
+---
+- One behavior per test; name it "does X when Y".
+- No snapshot tests for logic. Assert on values.
+- Mock only at the network boundary (msw handlers in test/mocks). Do not mock our own modules.
+- Every bug fix gets a regression test that fails without the fix.

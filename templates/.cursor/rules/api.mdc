@@ -1,0 +1,7 @@
+---
+description: API route conventions for the backend
+globs: ["src/api/**/*.ts"]
+alwaysApply: false
+---
+- Validate input with the zod schema in src/api/schemas before touching the DB.
+- Return errors via httpError() from src/lib/errors.ts, never throw raw Error.

@@ -1,0 +1,10 @@
+# .aider.conf.yml: Aider project defaults (loads CONVENTIONS.md, runs tests and lint after edits).
+# Guide: https://store.frankfor.you/guides/aider-conventions-examples.html
+# Written from the guide, which did not verify option names against aider.chat; check them there.
+model: sonnet            # use a model name your setup supports
+read: CONVENTIONS.md
+auto-commits: true
+auto-test: true
+test-cmd: pytest -q -x --maxfail=1   # keep this fast; run the full suite in CI
+lint-cmd:
+  - "python: ruff check"
