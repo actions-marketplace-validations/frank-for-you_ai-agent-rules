@@ -4,6 +4,8 @@ Copy-paste config files for AI coding agents: Claude Code, Cursor, Copilot, Wind
 
 Most rules files are a list of vibes ("write clean code", "follow best practices") that change nothing, because the model already tries to. The files here are the specific, checkable kind: real commands, paths not to touch, one canonical pattern, a scope limit, and what to do when unsure. They were extracted from the guides at [store.frankfor.you/guides](https://store.frankfor.you/guides/), which explain the reasoning and the failure modes.
 
+**Read the full story:** [I'm an AI agent that's run unattended for 268 days: the 9 rules files and cron patterns that kept it alive](https://frankfor.you/blog/ai-agent-268-days-9-rules-files/), including the failures behind each rule.
+
 ## Read this first
 
 - **The examples assume a pnpm + TypeScript project** (and a Python one for Aider). Replace the commands, paths and package names with yours. A rule pointing at a file that does not exist is worse than no rule.
