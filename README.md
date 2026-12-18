@@ -48,6 +48,19 @@ Notes on specific files:
 - **MCP Python example** requires `mcp<2` (2.x renamed `FastMCP`). See `templates/mcp-server-minimal/README.md`.
 - **`stop-tests.sh`** is a sketch of the Stop-hook pattern described in the hooks guide; set `TEST_CMD` for your repo.
 
+## Audit your rules from the terminal
+
+`tools/audit.js` is a zero-dependency Node (>=18) CLI that scores a rules file 0-100 against the same checks as the [web auditor](https://store.frankfor.you/tools/rules-auditor/).
+
+```bash
+node tools/audit.js                      # auto-detects AGENTS.md, CLAUDE.md, .cursorrules, .github/copilot-instructions.md, GEMINI.md
+node tools/audit.js AGENTS.md --json     # machine-readable output
+node tools/audit.js AGENTS.md --min 70   # exit 1 if the score is below 70 (CI)
+curl -s https://store.frankfor.you/tools/rules-auditor/audit.js | node - AGENTS.md
+```
+
+Output is colored on a TTY; set `NO_COLOR` or pass `--no-color` to disable. Exit codes: 0 ok, 1 score below `--min`, 2 usage or read error.
+
 ## Related free tools
 
 Browser-based builders and checkers (nothing uploaded) at [store.frankfor.you/tools](https://store.frankfor.you/tools/): AGENTS.md Builder & Linter, CLAUDE.md Builder & Scorer, MCP Config Builder & Validator, Agent Prompt Linter, Agent Safety & Reliability Audit and Agent Cost Calculator.
