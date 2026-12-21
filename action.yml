@@ -1,0 +1,29 @@
+name: AI Agent Rules Auditor
+description: Score CLAUDE.md, AGENTS.md, .cursorrules and similar agent rules files; fail the build on low scores or inline secrets.
+author: frank-for-you
+branding:
+  icon: check-circle
+  color: green
+inputs:
+  files:
+    description: Space-separated rules files to audit. Missing files are skipped.
+    required: false
+    default: "CLAUDE.md AGENTS.md .cursorrules .github/copilot-instructions.md"
+  min-score:
+    description: Minimum score (0-100) every audited file must reach.
+    required: false
+    default: "70"
+  fail-on-secrets:
+    description: Fail if a secret is found inline, regardless of min-score.
+    required: false
+    default: "true"
+runs:
+  using: composite
+  steps:
+    - name: Audit rules files
+      shell: bash
+      env:
+        INPUT_FILES: ${{ inputs.files }}
+        INPUT_MIN: ${{ inputs.min-score }}
+        INPUT_FOS: ${{ inputs.fail-on-secrets }}
+      run: bash "$GITHUB_ACTION_PATH/tools/action-run.sh" "$INPUT_MIN" "$INPUT_FOS" $INPUT_FILES

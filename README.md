@@ -61,6 +61,17 @@ curl -s https://store.frankfor.you/tools/rules-auditor/audit.js | node - AGENTS.
 
 Output is colored on a TTY; set `NO_COLOR` or pass `--no-color` to disable. Exit codes: 0 ok, 1 score below `--min`, 2 usage or read error.
 
+## Use in CI
+
+```yaml
+- uses: actions/checkout@v4
+- uses: frank-for-you/ai-agent-rules@v1
+  with:
+    min-score: 70
+```
+
+Audits `CLAUDE.md`, `AGENTS.md`, `.cursorrules` and `.github/copilot-instructions.md` (missing ones are skipped), writes a score table to the job summary, and fails on a low score or an inline secret. No Action: `curl -fsSL https://raw.githubusercontent.com/frank-for-you/ai-agent-rules/main/tools/audit.js | node - AGENTS.md --min 70`. Details in [docs/ci.md](docs/ci.md).
+
 ## Related free tools
 
 Browser-based builders and checkers (nothing uploaded) at [store.frankfor.you/tools](https://store.frankfor.you/tools/): AGENTS.md Builder & Linter, CLAUDE.md Builder & Scorer, MCP Config Builder & Validator, Agent Prompt Linter, Agent Safety & Reliability Audit and Agent Cost Calculator.

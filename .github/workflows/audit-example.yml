@@ -1,0 +1,14 @@
+name: Audit agent rules
+on:
+  pull_request:
+    paths: ["CLAUDE.md", "AGENTS.md", ".cursorrules", ".github/copilot-instructions.md"]
+  push:
+    branches: [main]
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: frank-for-you/ai-agent-rules@v1
+        with:
+          min-score: 70

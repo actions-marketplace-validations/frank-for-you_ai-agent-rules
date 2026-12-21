@@ -1,0 +1,5 @@
+Added action.yml (composite, inputs files/min-score/fail-on-secrets, green check-circle branding).
+Added tools/action-run.sh: skips missing files, passes if none exist, writes markdown to $GITHUB_STEP_SUMMARY; audit.js untouched.
+Tested locally: pass (exit 0), below-min (exit 1), fake sk- secret (exit 1), no files (exit 0).
+Added .github/workflows/audit-example.yml, README "Use in CI" section (Action snippet + curl alternative), docs/ci.md.
+Committed locally, not pushed. The @v1 tag does not exist yet; create it before the snippet works.
