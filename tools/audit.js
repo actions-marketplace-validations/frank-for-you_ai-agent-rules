@@ -143,4 +143,5 @@ function main() {
   return belowMin ? 1 : failed ? 2 : 0;
 }
 
-process.exitCode = main();
+if (require.main === module) process.exitCode = main();
+module.exports = { audit: audit, RULES: RULES, findSecrets: findSecrets };

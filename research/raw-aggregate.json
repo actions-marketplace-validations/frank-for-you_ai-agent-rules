@@ -1,0 +1,6880 @@
+{
+ "generated": "2026-12-23T16:02:59.118Z",
+ "note": {
+  "searches": 9,
+  "candidates": 423,
+  "skippedBig": 1,
+  "skippedDup": 10,
+  "fetchFail": 0
+ },
+ "files": [
+  {
+   "type": "AGENTS.md",
+   "bytes": 3149,
+   "lines": 44,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 211,
+   "lines": 7,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 8123,
+   "lines": 191,
+   "score": 30,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": true,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 7428,
+   "lines": 207,
+   "score": 34,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": true,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 3460,
+   "lines": 47,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 709,
+   "lines": 10,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 3074,
+   "lines": 28,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 8768,
+   "lines": 205,
+   "score": 46,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": true,
+    "subagent": false,
+    "writeit": true,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 5443,
+   "lines": 71,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 3225,
+   "lines": 76,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 280,
+   "lines": 12,
+   "score": 46,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": true,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 274,
+   "lines": 6,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 9258,
+   "lines": 140,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 2731,
+   "lines": 93,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 8062,
+   "lines": 111,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 3291,
+   "lines": 65,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 12535,
+   "lines": 209,
+   "score": 34,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": true,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 2769,
+   "lines": 20,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 3675,
+   "lines": 95,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 5724,
+   "lines": 73,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 2853,
+   "lines": 69,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 1277,
+   "lines": 24,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 808,
+   "lines": 29,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 7565,
+   "lines": 212,
+   "score": 42,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": true,
+    "writeit": true,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 2075,
+   "lines": 15,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 3941,
+   "lines": 107,
+   "score": 46,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": true,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 2589,
+   "lines": 59,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 9682,
+   "lines": 222,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 7195,
+   "lines": 187,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 32928,
+   "lines": 348,
+   "score": 44,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": true,
+    "subagent": true,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 24221,
+   "lines": 625,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 351,
+   "lines": 6,
+   "score": 42,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": true,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 4179,
+   "lines": 114,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 7167,
+   "lines": 106,
+   "score": 34,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": true,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 9460,
+   "lines": 87,
+   "score": 30,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": true,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 1615,
+   "lines": 16,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 5827,
+   "lines": 160,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 5646,
+   "lines": 208,
+   "score": 34,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": true,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 6549,
+   "lines": 157,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 2046,
+   "lines": 34,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 22775,
+   "lines": 289,
+   "score": 46,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": true,
+    "subagent": false,
+    "writeit": true,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 3350,
+   "lines": 68,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 7393,
+   "lines": 180,
+   "score": 34,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": true,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 3040,
+   "lines": 98,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 2303,
+   "lines": 51,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 3053,
+   "lines": 64,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 8516,
+   "lines": 126,
+   "score": 34,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": true,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 240,
+   "lines": 4,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 4062,
+   "lines": 67,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 949,
+   "lines": 28,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 8424,
+   "lines": 236,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 467,
+   "lines": 7,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 12677,
+   "lines": 122,
+   "score": 34,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": true,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 1629,
+   "lines": 35,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 4974,
+   "lines": 106,
+   "score": 56,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": true,
+    "subagent": true,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 2940,
+   "lines": 20,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 2077,
+   "lines": 48,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 2268,
+   "lines": 41,
+   "score": 42,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": true,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 398,
+   "lines": 24,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 2102,
+   "lines": 53,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 3788,
+   "lines": 129,
+   "score": 46,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": true,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 5203,
+   "lines": 92,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 2784,
+   "lines": 41,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 12593,
+   "lines": 257,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 12554,
+   "lines": 235,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 3843,
+   "lines": 47,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 3596,
+   "lines": 60,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 2143,
+   "lines": 55,
+   "score": 42,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": true,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 2629,
+   "lines": 44,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 4358,
+   "lines": 115,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 25807,
+   "lines": 407,
+   "score": 34,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": true,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 6689,
+   "lines": 179,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 12827,
+   "lines": 238,
+   "score": 30,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": true,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 16678,
+   "lines": 265,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 2109,
+   "lines": 53,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 4397,
+   "lines": 44,
+   "score": 40,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": true,
+    "cron": false,
+    "tokens": true
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 13554,
+   "lines": 87,
+   "score": 44,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": true,
+    "subagent": true,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 2268,
+   "lines": 17,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 7216,
+   "lines": 82,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 1364,
+   "lines": 44,
+   "score": 46,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": true,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 8878,
+   "lines": 159,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 8317,
+   "lines": 88,
+   "score": 34,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": true,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 5895,
+   "lines": 94,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 2882,
+   "lines": 51,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 16195,
+   "lines": 400,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 4641,
+   "lines": 109,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 11987,
+   "lines": 212,
+   "score": 42,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": true,
+    "writeit": true,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 1628,
+   "lines": 52,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 2702,
+   "lines": 43,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 8262,
+   "lines": 260,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 1389,
+   "lines": 35,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 1201,
+   "lines": 31,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 7351,
+   "lines": 109,
+   "score": 42,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": true,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 2613,
+   "lines": 26,
+   "score": 30,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": true,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 1446,
+   "lines": 12,
+   "score": 30,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": true,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 2839,
+   "lines": 61,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 2318,
+   "lines": 19,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 8270,
+   "lines": 62,
+   "score": 34,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": true,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 5112,
+   "lines": 35,
+   "score": 30,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": true,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 4629,
+   "lines": 39,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 34689,
+   "lines": 407,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 2589,
+   "lines": 53,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 4217,
+   "lines": 106,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 1185,
+   "lines": 24,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 2901,
+   "lines": 38,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 4781,
+   "lines": 72,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 8440,
+   "lines": 304,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 10436,
+   "lines": 215,
+   "score": 34,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": true,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 855,
+   "lines": 18,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 7738,
+   "lines": 75,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": true,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 2071,
+   "lines": 34,
+   "score": 46,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": true,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 4628,
+   "lines": 90,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 30834,
+   "lines": 347,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 2892,
+   "lines": 42,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": true,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 12440,
+   "lines": 254,
+   "score": 34,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": true,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 147,
+   "lines": 6,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 6569,
+   "lines": 123,
+   "score": 46,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": true,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 940,
+   "lines": 25,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 5956,
+   "lines": 113,
+   "score": 42,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": true,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 4575,
+   "lines": 91,
+   "score": 46,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": true,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 2235,
+   "lines": 27,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 30537,
+   "lines": 137,
+   "score": 34,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": true,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 711,
+   "lines": 10,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 11031,
+   "lines": 161,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 4669,
+   "lines": 80,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 2939,
+   "lines": 35,
+   "score": 46,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": true,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 64,
+   "lines": 2,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 482,
+   "lines": 9,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 10872,
+   "lines": 208,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 17586,
+   "lines": 104,
+   "score": 30,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": true,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 796,
+   "lines": 26,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 523,
+   "lines": 11,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 720,
+   "lines": 18,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 340,
+   "lines": 10,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 8631,
+   "lines": 219,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 2718,
+   "lines": 44,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 8369,
+   "lines": 167,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 357,
+   "lines": 5,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 8688,
+   "lines": 340,
+   "score": 34,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": true,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 1324,
+   "lines": 50,
+   "score": 40,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": true
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 1807,
+   "lines": 36,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 4804,
+   "lines": 129,
+   "score": 44,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": true,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 3527,
+   "lines": 45,
+   "score": 44,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": true,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 18301,
+   "lines": 103,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 3748,
+   "lines": 86,
+   "score": 46,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": true,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 14511,
+   "lines": 201,
+   "score": 34,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": true,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 1731,
+   "lines": 31,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 3022,
+   "lines": 52,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 272,
+   "lines": 10,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 10322,
+   "lines": 393,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 3775,
+   "lines": 83,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 7164,
+   "lines": 89,
+   "score": 30,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": true,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 2891,
+   "lines": 59,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "AGENTS.md",
+   "bytes": 6706,
+   "lines": 132,
+   "score": 34,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": true,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 3764,
+   "lines": 76,
+   "score": 42,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": true,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 9741,
+   "lines": 313,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 3580,
+   "lines": 65,
+   "score": 46,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": true,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 8247,
+   "lines": 207,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 10102,
+   "lines": 274,
+   "score": 34,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": true,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 3217,
+   "lines": 66,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 6654,
+   "lines": 55,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": true,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 1384,
+   "lines": 45,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 3560,
+   "lines": 82,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 3761,
+   "lines": 44,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 2571,
+   "lines": 68,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 5122,
+   "lines": 149,
+   "score": 42,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": true,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 197,
+   "lines": 5,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 3523,
+   "lines": 102,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 18195,
+   "lines": 499,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 6379,
+   "lines": 115,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 1046,
+   "lines": 25,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 9702,
+   "lines": 181,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 3905,
+   "lines": 98,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 4446,
+   "lines": 114,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 8690,
+   "lines": 191,
+   "score": 30,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": true,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 5888,
+   "lines": 59,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 14070,
+   "lines": 275,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 3875,
+   "lines": 52,
+   "score": 34,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": true,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 5435,
+   "lines": 174,
+   "score": 30,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": true,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 3300,
+   "lines": 65,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 97,
+   "lines": 4,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 2073,
+   "lines": 36,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 1199,
+   "lines": 35,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 11293,
+   "lines": 260,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 28758,
+   "lines": 413,
+   "score": 34,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": true,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 18576,
+   "lines": 85,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 39086,
+   "lines": 918,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 12984,
+   "lines": 157,
+   "score": 46,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": true,
+    "subagent": false,
+    "writeit": true,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 9359,
+   "lines": 236,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 1293,
+   "lines": 30,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 11837,
+   "lines": 166,
+   "score": 34,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": true,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 14512,
+   "lines": 113,
+   "score": 34,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": true,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 3163,
+   "lines": 43,
+   "score": 44,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": true,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 3557,
+   "lines": 84,
+   "score": 68,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": true,
+    "subagent": true,
+    "writeit": true,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 244,
+   "lines": 4,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 4274,
+   "lines": 163,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 150,
+   "lines": 7,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 5268,
+   "lines": 134,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 3601,
+   "lines": 36,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 2556,
+   "lines": 52,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 145,
+   "lines": 6,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 4721,
+   "lines": 80,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 695,
+   "lines": 30,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 6746,
+   "lines": 76,
+   "score": 34,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": true,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 1483,
+   "lines": 44,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 41245,
+   "lines": 840,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 59,
+   "lines": 2,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 5989,
+   "lines": 112,
+   "score": 42,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": true,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 11602,
+   "lines": 328,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 1436,
+   "lines": 33,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 98,
+   "lines": 6,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 6321,
+   "lines": 121,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 962,
+   "lines": 22,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 2818,
+   "lines": 83,
+   "score": 46,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": true,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 931,
+   "lines": 20,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 8192,
+   "lines": 167,
+   "score": 42,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": true,
+    "writeit": true,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 2543,
+   "lines": 39,
+   "score": 44,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": true,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 1485,
+   "lines": 39,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 3975,
+   "lines": 56,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 24691,
+   "lines": 554,
+   "score": 42,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": true,
+    "writeit": true,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 14069,
+   "lines": 305,
+   "score": 30,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": true,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 5140,
+   "lines": 70,
+   "score": 34,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": true,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 14128,
+   "lines": 247,
+   "score": 28,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": true
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 7695,
+   "lines": 155,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 230,
+   "lines": 6,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 4519,
+   "lines": 83,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 1216,
+   "lines": 33,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 1216,
+   "lines": 18,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 4925,
+   "lines": 95,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 14779,
+   "lines": 329,
+   "score": 34,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": true,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 88975,
+   "lines": 930,
+   "score": 44,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": true,
+    "writeit": false,
+    "cron": true,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 23266,
+   "lines": 454,
+   "score": 30,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": true,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 33899,
+   "lines": 551,
+   "score": 56,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": true,
+    "subagent": true,
+    "writeit": true,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 27179,
+   "lines": 285,
+   "score": 34,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": true,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 5177,
+   "lines": 88,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 4161,
+   "lines": 98,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 892,
+   "lines": 17,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 29370,
+   "lines": 681,
+   "score": 56,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": true,
+    "subagent": true,
+    "writeit": true,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 643,
+   "lines": 15,
+   "score": 46,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": true,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 15036,
+   "lines": 513,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 7598,
+   "lines": 128,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 815,
+   "lines": 28,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 10048,
+   "lines": 183,
+   "score": 34,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": true,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 7255,
+   "lines": 93,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 1903,
+   "lines": 42,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 815,
+   "lines": 27,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 8267,
+   "lines": 127,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 32244,
+   "lines": 709,
+   "score": 44,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": true,
+    "subagent": true,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 13199,
+   "lines": 225,
+   "score": 44,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": true,
+    "subagent": true,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 23570,
+   "lines": 269,
+   "score": 46,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": true,
+    "subagent": false,
+    "writeit": true,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 15419,
+   "lines": 412,
+   "score": 46,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": true,
+    "subagent": false,
+    "writeit": true,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 3664,
+   "lines": 62,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 9049,
+   "lines": 202,
+   "score": 34,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": true,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 1518,
+   "lines": 19,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 1308,
+   "lines": 36,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 203,
+   "lines": 6,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 44740,
+   "lines": 1003,
+   "score": 30,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": true,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 1596,
+   "lines": 30,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 13729,
+   "lines": 103,
+   "score": 34,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": true,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 1442,
+   "lines": 28,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 3175,
+   "lines": 98,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 2329,
+   "lines": 62,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 6308,
+   "lines": 173,
+   "score": 34,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": true,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 11851,
+   "lines": 279,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 11,
+   "lines": 2,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 75,
+   "lines": 4,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 3676,
+   "lines": 54,
+   "score": 58,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": true,
+    "subagent": false,
+    "writeit": true,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 6061,
+   "lines": 65,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 1064,
+   "lines": 19,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 4541,
+   "lines": 97,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 11078,
+   "lines": 210,
+   "score": 34,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": true,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 10,
+   "lines": 1,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 7308,
+   "lines": 213,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 2534,
+   "lines": 48,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 3308,
+   "lines": 66,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 1759,
+   "lines": 37,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 16297,
+   "lines": 159,
+   "score": 30,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": true,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 15098,
+   "lines": 262,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 39473,
+   "lines": 626,
+   "score": 42,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": true,
+    "writeit": true,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 9033,
+   "lines": 116,
+   "score": 46,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": true,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 3511,
+   "lines": 85,
+   "score": 46,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": true,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 6310,
+   "lines": 76,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 3345,
+   "lines": 45,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 3258,
+   "lines": 117,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 1239,
+   "lines": 17,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 1095,
+   "lines": 29,
+   "score": 46,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": true,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 26,
+   "lines": 3,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 6682,
+   "lines": 112,
+   "score": 54,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": true,
+    "writeit": true,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 4538,
+   "lines": 76,
+   "score": 44,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": true,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 2975,
+   "lines": 67,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 928,
+   "lines": 12,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 11271,
+   "lines": 140,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 10386,
+   "lines": 73,
+   "score": 30,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": true,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 2284,
+   "lines": 65,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 4163,
+   "lines": 70,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 7943,
+   "lines": 179,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 4631,
+   "lines": 93,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 29585,
+   "lines": 335,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 3108,
+   "lines": 67,
+   "score": 42,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": true,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 3958,
+   "lines": 90,
+   "score": 40,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": true
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 26809,
+   "lines": 279,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 6105,
+   "lines": 144,
+   "score": 46,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": true,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 16912,
+   "lines": 292,
+   "score": 34,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": true,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 1829,
+   "lines": 18,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 483,
+   "lines": 6,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 3169,
+   "lines": 68,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 7146,
+   "lines": 167,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": "CLAUDE.md",
+   "bytes": 4718,
+   "lines": 93,
+   "score": 46,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": true,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 4530,
+   "lines": 122,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 560,
+   "lines": 9,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 2201,
+   "lines": 60,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 3785,
+   "lines": 116,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 1740,
+   "lines": 78,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 123,
+   "lines": 3,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 268,
+   "lines": 10,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 3003,
+   "lines": 65,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 1903,
+   "lines": 62,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 17177,
+   "lines": 362,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 5412,
+   "lines": 163,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 957,
+   "lines": 15,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 55,
+   "lines": 2,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 17928,
+   "lines": 364,
+   "score": 28,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": true
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 843,
+   "lines": 40,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 14240,
+   "lines": 421,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 32,
+   "lines": 1,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 12401,
+   "lines": 319,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 345,
+   "lines": 15,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 17317,
+   "lines": 616,
+   "score": 42,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": true,
+    "safety": false,
+    "subagent": false,
+    "writeit": true,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 1350,
+   "lines": 38,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 6100,
+   "lines": 241,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 1451,
+   "lines": 20,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 1055,
+   "lines": 24,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 5600,
+   "lines": 84,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 193,
+   "lines": 1,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 349,
+   "lines": 11,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 2872,
+   "lines": 53,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 5663,
+   "lines": 109,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 181,
+   "lines": 2,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 457,
+   "lines": 9,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 5059,
+   "lines": 141,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 1540,
+   "lines": 37,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 2613,
+   "lines": 52,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 713,
+   "lines": 19,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 12429,
+   "lines": 360,
+   "score": 34,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": true,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 4318,
+   "lines": 141,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 20717,
+   "lines": 640,
+   "score": 30,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": true,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 453,
+   "lines": 5,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 2391,
+   "lines": 24,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 28524,
+   "lines": 579,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 10468,
+   "lines": 181,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 181,
+   "lines": 3,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 509,
+   "lines": 8,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 4672,
+   "lines": 168,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 884,
+   "lines": 26,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 1403,
+   "lines": 54,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 7108,
+   "lines": 176,
+   "score": 34,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": true,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 486,
+   "lines": 11,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 2118,
+   "lines": 79,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 319,
+   "lines": 5,
+   "score": 46,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": true,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 598,
+   "lines": 9,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 3607,
+   "lines": 80,
+   "score": 46,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": true,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 2163,
+   "lines": 67,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 46,
+   "lines": 2,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 4999,
+   "lines": 128,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 1707,
+   "lines": 59,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 17563,
+   "lines": 487,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 4287,
+   "lines": 77,
+   "score": 46,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": true,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 1022,
+   "lines": 15,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 192,
+   "lines": 5,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 6930,
+   "lines": 111,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 4230,
+   "lines": 100,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 777,
+   "lines": 16,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 44819,
+   "lines": 331,
+   "score": 34,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": true,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 4340,
+   "lines": 106,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 11812,
+   "lines": 477,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 467,
+   "lines": 12,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 699,
+   "lines": 13,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 909,
+   "lines": 16,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 958,
+   "lines": 31,
+   "score": 46,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": true,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 1816,
+   "lines": 23,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 5241,
+   "lines": 201,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 2173,
+   "lines": 28,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 1891,
+   "lines": 64,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 665,
+   "lines": 34,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 2467,
+   "lines": 135,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 411,
+   "lines": 15,
+   "score": 46,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": true,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 3370,
+   "lines": 84,
+   "score": 46,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": true,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 2009,
+   "lines": 53,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 5793,
+   "lines": 158,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": true,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 85,
+   "lines": 2,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 29662,
+   "lines": 685,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": true,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 753,
+   "lines": 27,
+   "score": 46,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": true,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 5520,
+   "lines": 205,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 7628,
+   "lines": 213,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 9974,
+   "lines": 221,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 2763,
+   "lines": 93,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 5568,
+   "lines": 45,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 351,
+   "lines": 14,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 484,
+   "lines": 12,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 7499,
+   "lines": 298,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 1862,
+   "lines": 42,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 15318,
+   "lines": 404,
+   "score": 20,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": false,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 843,
+   "lines": 17,
+   "score": 32,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": false,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  },
+  {
+   "type": ".cursorrules",
+   "bytes": 1880,
+   "lines": 33,
+   "score": 42,
+   "hardFail": false,
+   "rules": {
+    "secrets": true,
+    "pointer": true,
+    "search": false,
+    "safety": false,
+    "subagent": true,
+    "writeit": false,
+    "cron": false,
+    "tokens": false
+   }
+  }
+ ]
+}

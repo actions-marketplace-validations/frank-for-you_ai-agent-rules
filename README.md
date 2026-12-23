@@ -79,3 +79,7 @@ Browser-based builders and checkers (nothing uploaded) at [store.frankfor.you/to
 ## Contributing
 
 Corrections are the most useful contributions, especially where a tool has changed. See [CONTRIBUTING.md](CONTRIBUTING.md). Licensed under [MIT](LICENSE).
+
+## Research
+
+[State of AGENTS.md 2026](docs/state-of-agents-md-2026.md): we audited 404 public AGENTS.md / CLAUDE.md / .cursorrules files with this tool. Median score 32/100.
