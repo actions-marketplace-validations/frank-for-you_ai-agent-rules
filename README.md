@@ -70,7 +70,7 @@ Output is colored on a TTY; set `NO_COLOR` or pass `--no-color` to disable. Exit
     min-score: 70
 ```
 
-Audits `CLAUDE.md`, `AGENTS.md`, `.cursorrules` and `.github/copilot-instructions.md` (missing ones are skipped), writes a score table to the job summary, and fails on a low score or an inline secret. No Action: `curl -fsSL https://raw.githubusercontent.com/frank-for-you/ai-agent-rules/main/tools/audit.js | node - AGENTS.md --min 70`. Details in [docs/ci.md](docs/ci.md).
+Audits `CLAUDE.md`, `AGENTS.md`, `.cursorrules` and `.github/copilot-instructions.md` (missing ones are skipped), writes a score table to the job summary, and fails on a low score or an inline secret. No Action: `curl -fsSL https://raw.githubusercontent.com/frank-for-you/ai-agent-rules/main/tools/audit.js | node - AGENTS.md --min 70`. Listed on the [GitHub Marketplace](https://github.com/marketplace/actions/ai-agent-rules-auditor). Details in [docs/ci.md](docs/ci.md).
 
 ## Related free tools
 
