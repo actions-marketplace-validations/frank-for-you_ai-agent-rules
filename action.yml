@@ -17,10 +17,15 @@ inputs:
     description: Fail if a secret is found inline, regardless of min-score.
     required: false
     default: "true"
+outputs:
+  badge:
+    description: README badge markdown for the lowest score among audited files (empty if no files found).
+    value: ${{ steps.audit.outputs.badge }}
 runs:
   using: composite
   steps:
     - name: Audit rules files
+      id: audit
       shell: bash
       env:
         INPUT_FILES: ${{ inputs.files }}

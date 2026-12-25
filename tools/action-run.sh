@@ -35,6 +35,11 @@ for (const r of d.reports) {
 }
 const fails = d.reports.flatMap(r => r.results.filter(x => !x.ok).map(x => "- `" + r.file + "`: " + x.name + (x.detail ? " (" + x.detail + ")" : "") + ". " + x.fix));
 if (fails.length) md += "\n<details><summary>Failed checks</summary>\n\n" + fails.join("\n") + "\n\n</details>\n";
+const badge = d.badge;
+if (badge) {
+  md += "\nBadge for your README:\n\n```markdown\n" + badge + "\n```\n";
+  if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, "badge=" + badge + "\n");
+}
 fs.appendFileSync(process.env.SUMMARY, md);
 if (bad) console.error("Failed: score below " + min + " or secret found");
 process.exit(bad ? 1 : 0);

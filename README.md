@@ -72,6 +72,16 @@ Output is colored on a TTY; set `NO_COLOR` or pass `--no-color` to disable. Exit
 
 Audits `CLAUDE.md`, `AGENTS.md`, `.cursorrules` and `.github/copilot-instructions.md` (missing ones are skipped), writes a score table to the job summary, and fails on a low score or an inline secret. No Action: `curl -fsSL https://raw.githubusercontent.com/frank-for-you/ai-agent-rules/main/tools/audit.js | node - AGENTS.md --min 70`. Listed on the [GitHub Marketplace](https://github.com/marketplace/actions/ai-agent-rules-auditor). Details in [docs/ci.md](docs/ci.md).
 
+## Badge
+
+Every audit prints a ready-to-paste README badge. The CLI ends with a `Badge:` line (the lowest score when several files are audited), `--json` includes it as `badge`, the GitHub Action exposes it as the `badge` output, and the [browser auditor](https://store.frankfor.you/tools/rules-auditor/) shows it with a copy button.
+
+```markdown
+[![Agent rules: 80/100](https://img.shields.io/badge/agent%20rules-80%2F100-brightgreen)](https://store.frankfor.you/tools/rules-auditor/)
+```
+
+Colors: red below 40, orange 40-59, yellow 60-74, bright green 75 and up. The badge is a static shields.io image; paste it in again after your score changes.
+
 ## Related free tools
 
 Browser-based builders and checkers (nothing uploaded) at [store.frankfor.you/tools](https://store.frankfor.you/tools/): AGENTS.md Builder & Linter, CLAUDE.md Builder & Scorer, MCP Config Builder & Validator, Agent Prompt Linter, Agent Safety & Reliability Audit and Agent Cost Calculator.

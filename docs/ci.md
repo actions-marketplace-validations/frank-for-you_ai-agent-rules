@@ -21,6 +21,18 @@ The auditor scores each rules file 0-100 (see `tools/audit.js`). In CI you usual
 
 A markdown score table is written to the job summary. The step exits 1 on failure.
 
+## Output
+
+| Output | Meaning |
+|---|---|
+| `badge` | README badge markdown for the lowest score among audited files. Also printed in the job summary. |
+
+```yaml
+- id: rules
+  uses: frank-for-you/ai-agent-rules@v1
+- run: echo '${{ steps.rules.outputs.badge }}'
+```
+
 ## Without the Action
 
 ```bash
